@@ -1,4 +1,4 @@
-﻿/**
+/**
  * ============================================================
  *  EDIT YOUR PERSONAL DETAILS HERE
  *  Fields marked  // TODO: REPLACE  are placeholders.
